@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gcloud config *)",
+      "Bash(env)",
+      "PowerShell(Get-ChildItem Env: | Where-Object { $_.Name -match 'GOOGLE|GCLOUD|CLOUDSDK' })",
+      "Bash(gcloud compute *)",
+      "Bash(gcloud services *)",
+      "Bash(gcloud billing *)",
+      "Bash(terraform state *)"
+    ]
+  }
+}
